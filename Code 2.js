@@ -1366,20 +1366,20 @@ campaignTrail_temp.issues_json = [
         "fields": {
             "name": "Affordability",
             "description": "This has been a rallying cry for many democrats who amplify cries of cheap housing and goods.",
-            "stance_1": "Open Markets",
-            "stance_desc_1": "",
-            "stance_2": "Open Markets",
-            "stance_desc_2": "",
-            "stance_3": "Moderate",
-            "stance_desc_3": "",
-            "stance_4": "Moderate",
-            "stance_desc_4": "",
-            "stance_5": "Moderate",
-            "stance_desc_5": "",
-            "stance_6": "Protectionist",
-            "stance_desc_6": "",
-            "stance_7": "Protectionist",
-            "stance_desc_7": "",
+            "stance_1": "Top of mind",
+            "stance_desc_1": "These voters care deeply about affordability and support democratic policies and have been supporting for a long time. Common in the deepest blue states",
+            "stance_2": "Critical",
+            "stance_desc_2": "Important to these voters. They have started to be attracted to democrat policies. This belief is common especially in democrat regions.",
+            "stance_3": "Important",
+            "stance_desc_3": "Yes it is important and whatever works will be passed. Common sentiment across the nation.",
+            "stance_4": "Keep Faith",
+            "stance_desc_4": "The housing market will not decline in price one day. It will start declining over time thanks to Trump's great policies.",
+            "stance_5": "Keep Faith",
+            "stance_desc_5": "The housing market will not decline in price one day. It will start declining over time thanks to Trump's great policies.",
+            "stance_6": "Keep Faith",
+            "stance_desc_6": "The housing market will not decline in price one day. It will start declining over time thanks to Trump's great policies.",
+            "stance_7": "Keep Faith",
+            "stance_desc_7": "The housing market will not decline in price one day. It will start declining over time thanks to Trump's great policies.",
             "election": 20
         }
     },
@@ -1387,22 +1387,22 @@ campaignTrail_temp.issues_json = [
         "model": "campaign_trail.issue",
         "pk": 102,
         "fields": {
-            "name": "Foreign Policy",
-            "description": "'",
-            "stance_1": "Aggressive",
-            "stance_desc_1": "'",
-            "stance_2": "Aggressive",
-            "stance_desc_2": "'",
-            "stance_3": "Moderate",
-            "stance_desc_3": "'",
-            "stance_4": "Moderate",
-            "stance_desc_4": "'",
-            "stance_5": "Moderate",
-            "stance_desc_5": "'",
-            "stance_6": "Non-Interventionist",
-            "stance_desc_6": "'",
-            "stance_7": "Non-Interventionist",
-            "stance_desc_7": "'",
+            "name": "Trump",
+            "description": "Trump's approval rating is deeply underwater across the nation.",
+            "stance_1": "Strongly Disapproves",
+            "stance_desc_1": "The situation is catastrophic and Trump is adding bleach to the tumor. Common in deep blue states that revile everything that Trump does.",
+            "stance_2": "Disapproves",
+            "stance_desc_2": "They hate him for doing nothing for them. Common sentiment across the nation.",
+            "stance_3": "Slightly Disapproves",
+            "stance_desc_3": "Trump is not making the situation much better but it's mostly out of his control. Common in most republican states.",
+            "stance_4": "Approves",
+            "stance_desc_4": "They agree with Trump.",
+            "stance_5": "God",
+            "stance_desc_5": "\"I am the lord and savior: Trump!\"",
+            "stance_6": "God",
+            "stance_desc_6": "\"I am the lord and savior: Trump!\"",
+            "stance_7": "God",
+            "stance_desc_7": "\"I am the lord and savior: Trump!\"",
             "election": 20
         }
     },
@@ -1410,22 +1410,22 @@ campaignTrail_temp.issues_json = [
         "model": "campaign_trail.issue",
         "pk": 103,
         "fields": {
-            "name": "Social Issues",
-            "description": "'",
+            "name": "Foreign Policy",
+            "description": "",
             "stance_1": "Very Conservative",
-            "stance_desc_1": "'",
+            "stance_desc_1": "",
             "stance_2": "Conservative",
-            "stance_desc_2": "'",
+            "stance_desc_2": "",
             "stance_3": "Leans Conservative",
-            "stance_desc_3": "'",
+            "stance_desc_3": "",
             "stance_4": "Moderate",
-            "stance_desc_4": "'",
+            "stance_desc_4": "",
             "stance_5": "Leans Liberal",
-            "stance_desc_5": "'",
+            "stance_desc_5": "",
             "stance_6": "Liberal",
-            "stance_desc_6": "'",
+            "stance_desc_6": "",
             "stance_7": "Very Liberal",
-            "stance_desc_7": "'",
+            "stance_desc_7": "",
             "election": 20
         }
     },
@@ -3071,18 +3071,18 @@ campaignTrail_temp.candidate_issue_score_json = [
         "model": "campaign_trail.candidate_issue_score",
         "pk": 1001,
         "fields": {
-            "candidate": 200,
+            "candidate": 1001,
             "issue": 101,
-            "issue_score": 0.5
+            "issue_score": -0.4
         }
     },
     {
         "model": "campaign_trail.candidate_issue_score",
         "pk": 1002,
         "fields": {
-            "candidate": 200,
+            "candidate": 1001,
             "issue": 102,
-            "issue_score": 0.1
+            "issue_score": -0.7
         }
     },
     {
@@ -3116,18 +3116,18 @@ campaignTrail_temp.candidate_issue_score_json = [
         "model": "campaign_trail.candidate_issue_score",
         "pk": 1006,
         "fields": {
-            "candidate": 201,
+            "candidate": 1002,
             "issue": 101,
-            "issue_score": -0.3
+            "issue_score": 0.5
         }
     },
     {
         "model": "campaign_trail.candidate_issue_score",
         "pk": 1007,
         "fields": {
-            "candidate": 201,
+            "candidate": 1002,
             "issue": 102,
-            "issue_score": 0
+            "issue_score": 0.5
         }
     },
     {

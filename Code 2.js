@@ -1410,22 +1410,22 @@ campaignTrail_temp.issues_json = [
         "model": "campaign_trail.issue",
         "pk": 103,
         "fields": {
-            "name": "Social Issues",
-            "description": "'",
-            "stance_1": "Very Conservative",
-            "stance_desc_1": "'",
-            "stance_2": "Conservative",
-            "stance_desc_2": "'",
-            "stance_3": "Leans Conservative",
-            "stance_desc_3": "'",
-            "stance_4": "Moderate",
-            "stance_desc_4": "'",
-            "stance_5": "Leans Liberal",
-            "stance_desc_5": "'",
-            "stance_6": "Liberal",
-            "stance_desc_6": "'",
-            "stance_7": "Very Liberal",
-            "stance_desc_7": "'",
+            "name": "Foreign Policy",
+            "description": "There are 2 - or primarily one side. These are the commie hippies who make up a vast majority of America, and the government. The hippies oppose the Iran war and are unhappy. And the government has started the Iran war and doesn't want to de-escalate due to its incredible reliance on crack from all the wars.",
+            "stance_1": "Idealists",
+            "stance_desc_1": "These are the commie, peace-loving 20 year olds from the 60s who want the end to all wars and while at it - the end of a concept of an army. This is more of a caricature than an actual policy position.",
+            "stance_2": "Peace-loving",
+            "stance_desc_2": "These are people who don't worship Jesus because he is not peace loving enough. They despise all military intervention except in Ukraine. Common take in blue states",
+            "stance_3": "End it",
+            "stance_desc_3": "Get off of Iran. Common sentiment across the nation.",
+            "stance_4": "Weary",
+            "stance_desc_4": "They want a halt to most conflicts and are unwilling to end up in any entanglements. Common stance around America.",
+            "stance_5": "America-First!",
+            "stance_desc_5": "These voters voted for Trump but feel betrayed by him and his entanglements. Common sentiment especially in red states.",
+            "stance_6": "Just One More Intervention",
+            "stance_desc_6": "These are voters from the 2000s who support entanglements. Rare.",
+            "stance_7": "McArthurists",
+            "stance_desc_7": "Start nuclear armageddon!",
             "election": 20
         }
     },
@@ -1434,21 +1434,21 @@ campaignTrail_temp.issues_json = [
         "pk": 104,
         "fields": {
             "name": "Immigration",
-            "description": "'",
-            "stance_1": "Very Conservative",
-            "stance_desc_1": "'",
-            "stance_2": "Conservative",
-            "stance_desc_2": "'",
-            "stance_3": "Leans Conservative",
-            "stance_desc_3": "'",
-            "stance_4": "Moderate",
-            "stance_desc_4": "'",
-            "stance_5": "Leans Liberal",
-            "stance_desc_5": "'",
-            "stance_6": "Liberal",
-            "stance_desc_6": "'",
-            "stance_7": "Very Liberal",
-            "stance_desc_7": "'",
+            "description": "This issue has shifted sharply to the right and this is one card for Republicans. But it a slipping away from them. FAST.",
+            "stance_1": "End Borders!",
+            "stance_desc_1": "We should welcome everyone in! This sentiment is rare even in blue states.",
+            "stance_2": "Asylum Haven",
+            "stance_desc_2": "These voters want most immigrants to be let in and to support human rights.",
+            "stance_3": "Break the ice!",
+            "stance_desc_3": "ICE has become widely unpopular across the nation. This belief is common among voters.",
+            "stance_4": "Disapprove",
+            "stance_desc_4": "They think that the actions of the administration, while justified in principle have gone too far. This stance is broadly common across the nation.",
+            "stance_5": "Handled Well",
+            "stance_desc_5": "They approve of the administration's actions towards migrants. Common in red and border states.",
+            "stance_6": "Keep them out!",
+            "stance_desc_6": "Common sentiment in red states. They oppose asylum seekers and almost all immigrants.",
+            "stance_7": "Deport Minorities",
+            "stance_desc_7": "Anyone who is not them is not a citizen and should be deported. Common in some very white red states.",
             "election": 20
         }
     }
@@ -3089,18 +3089,18 @@ campaignTrail_temp.candidate_issue_score_json = [
         "model": "campaign_trail.candidate_issue_score",
         "pk": 1003,
         "fields": {
-            "candidate": 200,
+            "candidate": 1001,
             "issue": 103,
-            "issue_score": -0.5
+            "issue_score": -0.3
         }
     },
     {
         "model": "campaign_trail.candidate_issue_score",
         "pk": 1004,
         "fields": {
-            "candidate": 200,
+            "candidate": 1001,
             "issue": 104,
-            "issue_score": -0.6
+            "issue_score": -0.2
         }
     },
     {
@@ -3134,18 +3134,18 @@ campaignTrail_temp.candidate_issue_score_json = [
         "model": "campaign_trail.candidate_issue_score",
         "pk": 1008,
         "fields": {
-            "candidate": 201,
+            "candidate": 1002,
             "issue": 103,
-            "issue_score": 0.55
+            "issue_score": 0.8
         }
     },
     {
         "model": "campaign_trail.candidate_issue_score",
         "pk": 1009,
         "fields": {
-            "candidate": 201,
+            "candidate": 1002,
             "issue": 104,
-            "issue_score": 0.55
+            "issue_score": 0.7
         }
     },
     {
@@ -8401,7 +8401,13 @@ campaignTrail_temp.answer_feedback_json = [
 
 campaignTrail_temp.jet_data = [{
     "mapping_enabled": false,
-    "mapping_data": {}
+    "mapping_data": {},
+    "banner_enabled": false,
+    "banner_data": {},
+    "endings_enabled": false,
+    "ending_data": {},
+    "cyoa_enabled": false,
+    "cyoa_data": {}
 }
 ]
 
